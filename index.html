@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anu and Meenu's DA Journey</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f3f3eb;
+    color: #35483c;
+    padding: 35px 18px;
+}
+
+.container {
+    max-width: 760px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 35px 15px;
+    border-bottom: 1px solid #cbd4c5;
+    margin-bottom: 28px;
+}
+
+header p {
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #84947e;
+    margin-bottom: 14px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 5vw, 39px);
+    font-weight: normal;
+    color: #425b47;
+    line-height: 1.3;
+}
+
+.subtitle {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #899487;
+}
+
+.card {
+    background: #fffef9;
+    border: 1px solid #dce2d6;
+    border-radius: 13px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px #40543b0a;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: #48634d;
+}
+
+.description {
+    font-size: 13px;
+    color: #92988c;
+    margin-bottom: 22px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 9px;
+}
+
+.progress-bar {
+    height: 8px;
+    background: #e8ece4;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.progress {
+    height: 100%;
+    width: 0%;
+    background: #829b7b;
+    transition: width .3s ease;
+}
+
+.topic {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #9aab91;
+    font-weight: 600;
+    margin: 22px 0 12px;
+}
+
+.task {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 11px 5px;
+    border-bottom: 1px solid #f0f0e9;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.task:last-child {
+    border-bottom: none;
+}
+
+.task input {
+    accent-color: #779476;
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    cursor: pointer;
+}
+
+.task:has(input:checked) span {
+    text-decoration: line-through;
+    color: #a5afa0;
+}
+
+footer {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #879781;
+    padding: 25px 10px;
+    font-size: 15px;
+}
+
+.reset {
+    display: block;
+    margin: 10px auto;
+    border: 1px solid #b9c8b3;
+    background: transparent;
+    color: #627c62;
+    padding: 9px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.reset:hover {
+    background: #e4eadf;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <p>OUR LEARNING JOURNAL · 2027</p>
+    <h1>Anu and Meenu's<br>DA Journey</h1>
+    <div class="subtitle">
+        Small steps, consistent efforts, bigger dreams.
+    </div>
+</header>
+
+<section class="card">
+
+    <h2 class="section-title">Excel Checklist</h2>
+    <p class="description">
+        Mastering Microsoft Excel for Data Analytics
+    </p>
+
+    <div class="progress-info">
+        <span>Our Excel progress</span>
+        <span id="percentage">0%</span>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress" id="progress"></div>
+    </div>
+
+    <div id="checklist">
+
+        <p class="topic">01 · Excel Foundations</p>
+
+        <label class="task"><input type="checkbox"><span>Excel interface, workbooks and worksheets</span></label>
+        <label class="task"><input type="checkbox"><span>Rows, columns, cells and cell references</span></label>
+        <label class="task"><input type="checkbox"><span>Data types and number formatting</span></label>
+        <label class="task"><input type="checkbox"><span>Relative, absolute and mixed references</span></label>
+        <label class="task"><input type="checkbox"><span>Excel Tables and structured references</span></label>
+
+        <p class="topic">02 · Essential Formulas & Functions</p>
+
+        <label class="task"><input type="checkbox"><span>SUM, AVERAGE, MIN, MAX and COUNT</span></label>
+        <label class="task"><input type="checkbox"><span>IF, IFS, AND, OR and IFERROR</span></label>
+        <label class="task"><input type="checkbox"><span>SUMIF, SUMIFS, COUNTIF and COUNTIFS</span></label>
+        <label class="task"><input type="checkbox"><span>VLOOKUP, HLOOKUP and XLOOKUP</span></label>
+        <label class="task"><input type="checkbox"><span>INDEX and MATCH</span></label>
+        <label class="task"><input type="checkbox"><span>LEFT, RIGHT, MID, TRIM and TEXT</span></label>
+        <label class="task"><input type="checkbox"><span>DATE, TODAY, YEAR, MONTH and DATEDIF</span></label>
+        <label class="task"><input type="checkbox"><span>FILTER, SORT, UNIQUE and dynamic arrays</span></label>
+
+        <p class="topic">03 · Data Cleaning & Preparation</p>
+
+        <label class="task"><input type="checkbox"><span>Remove duplicates</span></label>
+        <label class="task"><input type="checkbox"><span>Find and handle missing values</span></label>
+        <label class="task"><input type="checkbox"><span>Text to Columns</span></label>
+        <label class="task"><input type="checkbox"><span>Find and Replace</span></label>
+        <label class="task"><input type="checkbox"><span>Flash Fill</span></label>
+        <label class="task"><input type="checkbox"><span>Sort and Filter data</span></label>
+        <label class="task"><input type="checkbox"><span>Conditional Formatting</span></label>
+        <label class="task"><input type="checkbox"><span>Data Validation and dropdown lists</span></label>
+
+        <p class="topic">04 · Pivot Tables & Analysis</p>
+
+        <label class="task"><input type="checkbox"><span>Create and customise PivotTables</span></label>
+        <label class="task"><input type="checkbox"><span>Group and summarise data</span></label>
+        <label class="task"><input type="checkbox"><span>Calculated fields and value settings</span></label>
+        <label class="task"><input type="checkbox"><span>PivotCharts</span></label>
+        <label class="task"><input type="checkbox"><span>Slicers and Timelines</span></label>
+        <label class="task"><input type="checkbox"><span>Subtotals and What-If Analysis</span></label>
+
+        <p class="topic">05 · Power Query</p>
+
+        <label class="task"><input type="checkbox"><span>Introduction to Power Query Editor</span></label>
+        <label class="task"><input type="checkbox"><span>Import data from Excel, CSV and folders</span></label>
+        <label class="task"><input type="checkbox"><span>Change data types and clean columns</span></label>
+        <label class="task"><input type="checkbox"><span>Remove rows, errors and duplicates</span></label>
+        <label class="task"><input type="checkbox"><span>Split and merge columns</span></label>
+        <label class="task"><input type="checkbox"><span>Append Queries</span></label>
+        <label class="task"><input type="checkbox"><span>Merge Queries and join types</span></label>
+        <label class="task"><input type="checkbox"><span>Pivot and Unpivot columns</span></label>
+        <label class="task"><input type="checkbox"><span>Refresh and automate data transformations</span></label>
+
+        <p class="topic">06 · Charts & Visualisation</p>
+
+        <label class="task"><input type="checkbox"><span>Column, Bar, Line and Pie charts</span></label>
+        <label class="task"><input type="checkbox"><span>Combo charts and secondary axis</span></label>
+        <label class="task"><input type="checkbox"><span>Scatter plots and Histograms</span></label>
+        <label class="task"><input type="checkbox"><span>Chart formatting and labels</span></label>
+        <label class="task"><input type="checkbox"><span>Choosing the right chart for the data</span></label>
+
+        <p class="topic">07 · Interactive Dashboards</p>
+
+        <label class="task"><input type="checkbox"><span>Dashboard layout and design</span></label>
+        <label class="task"><input type="checkbox"><span>Creating KPI cards</span></label>
+        <label class="task"><input type="checkbox"><span>Combining PivotTables and PivotCharts</span></label>
+        <label class="task"><input type="checkbox"><span>Adding Slicers and interactive filters</span></label>
+        <label class="task"><input type="checkbox"><span>Dynamic charts and reports</span></label>
+        <label class="task"><input type="checkbox"><span>Dashboard refresh and usability</span></label>
+
+        <p class="topic">08 · Practical Projects</p>
+
+        <label class="task"><input type="checkbox"><span>Sales data cleaning project</span></label>
+        <label class="task"><input type="checkbox"><span>Sales performance analysis using PivotTables</span></label>
+        <label class="task"><input type="checkbox"><span>Interactive Sales Dashboard</span></label>
+        <label class="task"><input type="checkbox"><span>End-to-end Excel analytics project</span></label>
+        <label class="task"><input type="checkbox"><span>Document insights and business recommendations</span></label>
+
+    </div>
+
+</section>
+
+<button class="reset" onclick="resetChecklist()">
+    Reset checklist
+</button>
+
+<footer>
+    Two learners. One journey. A future we're building together.
+</footer>
+
+</div>
+
+<script>
+const checkboxes = document.querySelectorAll(
+    '#checklist input[type="checkbox"]'
+);
+
+function updateProgress() {
+    const total = checkboxes.length;
+    const completed = [...checkboxes].filter(
+        box => box.checked
+    ).length;
+
+    const percent = Math.round((completed / total) * 100);
+
+    document.getElementById('percentage').textContent =
+        percent + '%';
+
+    document.getElementById('progress').style.width =
+        percent + '%';
+}
+
+checkboxes.forEach(box => {
+    box.addEventListener('change', updateProgress);
+});
+
+function resetChecklist() {
+    if (confirm('Reset your Excel progress?')) {
+        checkboxes.forEach(box => box.checked = false);
+        updateProgress();
+    }
+}
+
+updateProgress();
+</script>
+
+</body>
+</html>
